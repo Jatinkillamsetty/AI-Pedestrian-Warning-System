@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Extracted PyTorch archives (keep .pt / .onnx weights)
+models/yolov8n/
+models/yolov8n (2)/
+
+# Runtime & env
+.env
+*.log
+output/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
