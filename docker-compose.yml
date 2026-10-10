@@ -1,0 +1,9 @@
+services:
+  warning-system:
+    build: .
+    container_name: pedestrian-warning-app
+    restart: unless-stopped
+    environment:
+      ESP32_SERIAL_PORT: SIMULATOR
+    ports:
+      - "8501:8501"
